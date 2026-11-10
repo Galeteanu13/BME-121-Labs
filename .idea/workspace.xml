@@ -6,6 +6,7 @@
   <component name="BackendCodeEditorMiscSettings">
     <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
     <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/LiveTemplatesHousekeeping/HotspotSessionHintIsShown/@EntryValue" value="true" type="bool" />
     <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
   </component>
   <component name="CMakePresetLoader">{
@@ -28,7 +29,13 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="69d9d0ad-3dfb-48bc-bb64-b42655100de5" name="Changes" comment="lab 6 part 2">
+    <list default="true" id="69d9d0ad-3dfb-48bc-bb64-b42655100de5" name="Changes" comment="fixed input error for pi.cpp">
+      <change afterPath="$PROJECT_DIR$/Fibonacci/testPI.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab 7/bisection.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab 7/quadratic.cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab 7/triangle.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeLists.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Lab 6/pi.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Lab 6/pi.cpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -82,6 +89,7 @@
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
     &quot;C/C++ File.Lab2Main.cpp.executor&quot;: &quot;Run&quot;,
+    &quot;C/C++ File.bisection.cpp.executor&quot;: &quot;Run&quot;,
     &quot;C/C++ File.diamond.cpp.executor&quot;: &quot;Run&quot;,
     &quot;C/C++ File.dimond.cpp.executor&quot;: &quot;Run&quot;,
     &quot;C/C++ File.factorial.cpp.executor&quot;: &quot;Run&quot;,
@@ -90,8 +98,11 @@
     &quot;C/C++ File.lab02021.cpp.executor&quot;: &quot;Run&quot;,
     &quot;C/C++ File.main.cpp.executor&quot;: &quot;Run&quot;,
     &quot;C/C++ File.pi.cpp.executor&quot;: &quot;Run&quot;,
+    &quot;C/C++ File.quadratic.cpp.executor&quot;: &quot;Run&quot;,
     &quot;C/C++ File.screentime.executor&quot;: &quot;Run&quot;,
     &quot;C/C++ File.square.cpp.executor&quot;: &quot;Run&quot;,
+    &quot;C/C++ File.testPI.cpp.executor&quot;: &quot;Run&quot;,
+    &quot;C/C++ File.triangle.cpp.executor&quot;: &quot;Run&quot;,
     &quot;C/C++ File.wdhms.cpp.executor&quot;: &quot;Run&quot;,
     &quot;C/C++ File.wind.cpp.executor&quot;: &quot;Run&quot;,
     &quot;CMake Application.BME121_Projects.executor&quot;: &quot;Run&quot;,
@@ -127,7 +138,7 @@
       <recent name="C:\Users\nicol\CLionProjects\BME121 Projects\Tick Tac Toe" />
     </key>
   </component>
-  <component name="RunManager" selected="C/C++ File.pi.cpp">
+  <component name="RunManager" selected="C/C++ File.bisection.cpp">
     <configuration default="true" type="CMakeBoostTestRunConfigurationType" factoryName="Boost Test" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" TEST_MODE="SUITE_TEST">
       <method v="2">
         <option name="BeforeTestRunTask" enabled="true" />
@@ -151,6 +162,12 @@
     <configuration name="BME121_Projects" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="BME121_Projects" TARGET_NAME="BME121_Projects" CONFIG_NAME="Debug" RUN_TARGET_PROJECT_NAME="BME121_Projects" RUN_TARGET_NAME="BME121_Projects">
       <method v="2">
         <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="bisection.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" nameIsGenerated="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="BME121_Projects" TARGET_NAME="bisection.cpp" CONFIG_NAME="bisection.cpp">
+      <option name="sourceFile" value="C:\Users\nicol\CLionProjects\BME121 Projects\Lab 7\bisection.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
       </method>
     </configuration>
     <configuration name="diamond.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" nameIsGenerated="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="BME121_Projects" TARGET_NAME="diamond.cpp" CONFIG_NAME="diamond.cpp">
@@ -189,6 +206,12 @@
         <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
       </method>
     </configuration>
+    <configuration name="quadratic.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" nameIsGenerated="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="BME121_Projects" TARGET_NAME="quadratic.cpp" CONFIG_NAME="quadratic.cpp">
+      <option name="sourceFile" value="C:\Users\nicol\CLionProjects\BME121 Projects\Lab 7\quadratic.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="screentime" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="BME121_Projects" TARGET_NAME="screentime" CONFIG_NAME="screentime">
       <option name="sourceFile" value="C:\Users\nicol\CLionProjects\BME121 Projects\Lab 3\screentime.cpp" />
       <method v="2">
@@ -197,6 +220,18 @@
     </configuration>
     <configuration name="square.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" nameIsGenerated="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="BME121_Projects" TARGET_NAME="square.cpp" CONFIG_NAME="square.cpp">
       <option name="sourceFile" value="C:\Users\nicol\CLionProjects\BME121 Projects\Lab 5\square.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="testPI.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" nameIsGenerated="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="BME121_Projects" TARGET_NAME="testPI.cpp" CONFIG_NAME="testPI.cpp">
+      <option name="sourceFile" value="C:\Users\nicol\CLionProjects\BME121 Projects\Fibonacci\testPI.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="triangle.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" nameIsGenerated="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="BME121_Projects" TARGET_NAME="triangle.cpp" CONFIG_NAME="triangle.cpp">
+      <option name="sourceFile" value="C:\Users\nicol\CLionProjects\BME121 Projects\Lab 7\triangle.cpp" />
       <method v="2">
         <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
       </method>
@@ -222,6 +257,10 @@
       <item itemvalue="C/C++ File.square.cpp" />
       <item itemvalue="C/C++ File.diamond.cpp" />
       <item itemvalue="C/C++ File.pi.cpp" />
+      <item itemvalue="C/C++ File.quadratic.cpp" />
+      <item itemvalue="C/C++ File.testPI.cpp" />
+      <item itemvalue="C/C++ File.triangle.cpp" />
+      <item itemvalue="C/C++ File.bisection.cpp" />
       <item itemvalue="C/C++ File.wdhms.cpp" />
       <item itemvalue="C/C++ File.wind.cpp" />
       <item itemvalue="CMake Application.BME121_Projects" />
@@ -229,6 +268,12 @@
   </component>
   <component name="SelectedDebugProfileService">{
   &quot;profileIdByStamp&quot;: [
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ File.triangle.cpp&quot;
+      },
+      &quot;second&quot;: &quot;e027706d-e0cc-4bb8-9c23-c69897f72963&quot;
+    },
     {
       &quot;first&quot;: {
         &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ File.screentime&quot;
@@ -255,19 +300,37 @@
     },
     {
       &quot;first&quot;: {
-        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ File.main.cpp&quot;
-      },
-      &quot;second&quot;: &quot;e027706d-e0cc-4bb8-9c23-c69897f72963&quot;
-    },
-    {
-      &quot;first&quot;: {
         &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ File.diamond.cpp&quot;
       },
       &quot;second&quot;: &quot;e027706d-e0cc-4bb8-9c23-c69897f72963&quot;
     },
     {
       &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ File.main.cpp&quot;
+      },
+      &quot;second&quot;: &quot;e027706d-e0cc-4bb8-9c23-c69897f72963&quot;
+    },
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ File.quadratic.cpp&quot;
+      },
+      &quot;second&quot;: &quot;e027706d-e0cc-4bb8-9c23-c69897f72963&quot;
+    },
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ File.bisection.cpp&quot;
+      },
+      &quot;second&quot;: &quot;e027706d-e0cc-4bb8-9c23-c69897f72963&quot;
+    },
+    {
+      &quot;first&quot;: {
         &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ File.wind.cpp&quot;
+      },
+      &quot;second&quot;: &quot;e027706d-e0cc-4bb8-9c23-c69897f72963&quot;
+    },
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ File.testPI.cpp&quot;
       },
       &quot;second&quot;: &quot;e027706d-e0cc-4bb8-9c23-c69897f72963&quot;
     },
@@ -290,7 +353,7 @@
       &quot;second&quot;: &quot;e027706d-e0cc-4bb8-9c23-c69897f72963&quot;
     }
   ],
-  &quot;modificationCount&quot;: 29
+  &quot;modificationCount&quot;: 36
 }</component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -328,7 +391,8 @@
     <MESSAGE value="lab 5" />
     <MESSAGE value="lab 6" />
     <MESSAGE value="lab 6 part 2" />
-    <option name="LAST_COMMIT_MESSAGE" value="lab 6 part 2" />
+    <MESSAGE value="fixed input error for pi.cpp" />
+    <option name="LAST_COMMIT_MESSAGE" value="fixed input error for pi.cpp" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

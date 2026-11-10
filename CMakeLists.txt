@@ -16,4 +16,8 @@ add_executable(
         "Lab 5/factorial.cpp"
         Fibonacci/Fibonacci.cpp
         Fibonacci/derivitive.cpp
-        Fibonacci/thing.cpp)
+        Fibonacci/thing.cpp
+        Fibonacci/testPI.cpp
+        "Lab 7/quadratic.cpp"
+        "Lab 7/triangle.cpp"
+        "Lab 7/bisection.cpp")
