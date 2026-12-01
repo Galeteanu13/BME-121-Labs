@@ -29,16 +29,8 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="69d9d0ad-3dfb-48bc-bb64-b42655100de5" name="Changes" comment="Lab 7">
-      <change afterPath="$PROJECT_DIR$/Lab 8/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lab 8/CMakeLists.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lab 8/Part 2/large_sum.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lab 8/Part 2/large_sum.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lab 8/coord.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lab 8/coord.h" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Lab 8/gps.cpp" afterDir="false" />
+    <list default="true" id="69d9d0ad-3dfb-48bc-bb64-b42655100de5" name="Changes" comment="Lab 8">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeLists.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -273,8 +265,6 @@
       </method>
     </configuration>
     <list>
-      <item itemvalue="CMake Application.BME121_Projects" />
-      <item itemvalue="CMake Application.Lab 8" />
       <item itemvalue="C/C++ File.bisection.cpp" />
       <item itemvalue="C/C++ File.diamond.cpp" />
       <item itemvalue="C/C++ File.factorial.cpp" />
@@ -290,6 +280,8 @@
       <item itemvalue="C/C++ File.triangle.cpp" />
       <item itemvalue="C/C++ File.wdhms.cpp" />
       <item itemvalue="C/C++ File.wind.cpp" />
+      <item itemvalue="CMake Application.BME121_Projects" />
+      <item itemvalue="CMake Application.Lab 8" />
     </list>
   </component>
   <component name="SelectedDebugProfileService">{
@@ -439,7 +431,8 @@
     <MESSAGE value="lab 6 part 2" />
     <MESSAGE value="fixed input error for pi.cpp" />
     <MESSAGE value="Lab 7" />
-    <option name="LAST_COMMIT_MESSAGE" value="Lab 7" />
+    <MESSAGE value="Lab 8" />
+    <option name="LAST_COMMIT_MESSAGE" value="Lab 8" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
